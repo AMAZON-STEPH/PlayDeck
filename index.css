@@ -1,0 +1,7 @@
+*{
+  font-family: poppins;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;             
+}
